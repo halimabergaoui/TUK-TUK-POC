@@ -1,0 +1,26 @@
+{
+  "name": "tuktuk-poc",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "poc": "ts-node poc.ts",
+    "cron-poc": "ts-node cron-poc.ts",
+    "remote-poc": "ts-node remote-poc.ts",
+    "remote-server": "ts-node remote-server.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.0",
+    "@helium/cron-sdk": "^0.0.10",
+    "@helium/tuktuk-idls": "^0.0.10",
+    "@helium/tuktuk-sdk": "^0.0.10",
+    "@solana/web3.js": "^1.95.0",
+    "express": "^4.19.2",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
